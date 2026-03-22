@@ -1,0 +1,6 @@
+{"timestamp":"2026-03-20T14:00:00Z","type":"session_meta","payload":{"id":"session-alpha","timestamp":"2026-03-20T14:00:00Z","cwd":"/Users/mishca/scripts/alpha","originator":"codex_cli_rs","cli_version":"0.110.0","source":"cli","model_provider":"openai","git":{"branch":"main","repository_url":"https://github.com/acme/alpha.git"}}}
+{"timestamp":"2026-03-20T14:00:02Z","type":"response_item","payload":{"type":"message","role":"user","content":[{"type":"input_text","text":"show me the recent crawl errors"}]}}
+{"timestamp":"2026-03-20T14:00:04Z","type":"response_item","payload":{"type":"reasoning","summary":[{"type":"summary_text","text":"Planning the crawl error review"}],"content":null,"encrypted_content":"secret"}}
+{"timestamp":"2026-03-20T14:00:05Z","type":"response_item","payload":{"type":"function_call","name":"shell","arguments":"{\"cmd\":\"ls -la\",\"workdir\":\"/Users/mishca/scripts/alpha\"}","call_id":"call-alpha"}}
+{"timestamp":"2026-03-20T14:00:06Z","type":"response_item","payload":{"type":"function_call_output","call_id":"call-alpha","output":"{\"output\":\"assets\\nlib\\nmix.exs\\n\",\"metadata\":{\"exit_code\":0}}"}}
+{"timestamp":"2026-03-20T14:00:07Z","type":"event_msg","payload":{"type":"agent_message","message":"I found the crawl traces in the assets and lib folders.","phase":"commentary"}}
